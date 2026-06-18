@@ -1,0 +1,14 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Dependency / build folders that learners may create while doing exercises
+node_modules/
+__pycache__/
+.env
+.env.local
+dist/
+build/
