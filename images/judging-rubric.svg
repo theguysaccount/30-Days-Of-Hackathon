@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Sample hackathon judging rubric with weighted categories">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="barHi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d97706"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="700" rx="22" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <rect width="1000" height="92" rx="22" fill="#2e1065"/>
+  <rect y="60" width="1000" height="32" fill="#2e1065"/>
+  <text x="500" y="58" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">Sample Hackathon Judging Rubric</text>
+
+  <!-- bars: x start 300, full width 600 = 100% -->
+  <!-- Impact 25 (hi) -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="60" y="172" font-size="22" font-weight="bold" fill="#1f2937">Impact / Usefulness</text>
+    <rect x="300" y="150" width="600" height="30" rx="8" fill="#f3f4f6"/>
+    <rect x="300" y="150" width="450" height="30" rx="8" fill="url(#barHi)"/>
+    <text x="912" y="172" text-anchor="end" font-size="20" font-weight="bold" fill="#92400e">25%</text>
+
+    <text x="60" y="242" font-size="22" font-weight="bold" fill="#1f2937">Presentation / Pitch</text>
+    <rect x="300" y="220" width="600" height="30" rx="8" fill="#f3f4f6"/>
+    <rect x="300" y="220" width="450" height="30" rx="8" fill="url(#barHi)"/>
+    <text x="912" y="242" text-anchor="end" font-size="20" font-weight="bold" fill="#92400e">25%</text>
+
+    <text x="60" y="312" font-size="22" font-weight="bold" fill="#1f2937">Technical Difficulty</text>
+    <rect x="300" y="290" width="600" height="30" rx="8" fill="#f3f4f6"/>
+    <rect x="300" y="290" width="360" height="30" rx="8" fill="url(#bar)"/>
+    <text x="912" y="312" text-anchor="end" font-size="20" font-weight="bold" fill="#5b21b6">20%</text>
+
+    <text x="60" y="382" font-size="22" font-weight="bold" fill="#1f2937">Innovation / Creativity</text>
+    <rect x="300" y="360" width="600" height="30" rx="8" fill="#f3f4f6"/>
+    <rect x="300" y="360" width="270" height="30" rx="8" fill="url(#bar)"/>
+    <text x="912" y="382" text-anchor="end" font-size="20" font-weight="bold" fill="#5b21b6">15%</text>
+
+    <text x="60" y="452" font-size="22" font-weight="bold" fill="#1f2937">Design / UX</text>
+    <rect x="300" y="430" width="600" height="30" rx="8" fill="#f3f4f6"/>
+    <rect x="300" y="430" width="270" height="30" rx="8" fill="url(#bar)"/>
+    <text x="912" y="452" text-anchor="end" font-size="20" font-weight="bold" fill="#5b21b6">15%</text>
+  </g>
+
+  <!-- key insight callout -->
+  <rect x="60" y="520" width="880" height="120" rx="14" fill="#faf5ff" stroke="#d8b4fe" stroke-width="2"/>
+  <text x="86" y="562" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#6d28d9">💡 The big insight</text>
+  <text x="86" y="598" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#374151">Presentation + Impact = <tspan font-weight="bold" fill="#92400e">50%</tspan> of the score (gold bars) — and they're exactly</text>
+  <text x="86" y="624" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#374151">the parts beginners skip. Build toward the rubric, not just the features.</text>
+
+  <text x="500" y="676" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#9ca3af">Example weights — every event publishes its own. Always read the real rubric (Day 4).</text>
+</svg>

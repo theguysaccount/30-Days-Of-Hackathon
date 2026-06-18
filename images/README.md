@@ -1,8 +1,15 @@
 # 🖼️ Images
 
-This folder holds the visual assets referenced across the challenge. The Markdown files link to the filenames below. **No binary image files are committed yet** — this note documents what each asset should be so you (or a contributor) can drop in real images later without breaking any links.
+This folder holds the visual assets referenced across the challenge. The Markdown files link to the filenames below.
 
-> Until real images are added, the `![alt text](path)` references will simply show their **alt text** on GitHub — which is intentional and accessible. Add the files when you're ready; the links already point to the right paths.
+**The core assets are now included** as PNGs, alongside their editable **SVG source files**:
+
+- `banner.png` — the README banner.
+- `judging-rubric.png` — the weighted rubric diagram (Day 4, Day 30).
+- `pitch-structure.png` — the 3-minute pitch flow (Day 23).
+- `mvp-scope.png` — the MoSCoW scoping diagram (Day 12).
+
+The matching `*.svg` files are the sources. Edit an SVG, then regenerate the PNG (on macOS the PNGs were produced with `qlmanage`/Pillow; any SVG-to-PNG tool works — e.g. `rsvg-convert banner.svg -o banner.png`). The optional week-divider graphics below are **not yet created** — they're documented so a contributor can add them without breaking links; until then their `![alt text](path)` references simply show alt text, which is intentional and accessible.
 
 ## Referenced assets
 
