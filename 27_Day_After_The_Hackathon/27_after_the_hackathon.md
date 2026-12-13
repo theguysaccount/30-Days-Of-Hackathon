@@ -32,6 +32,8 @@ Your project is proof you can build and ship — make it visible:
 - **Add it to your portfolio / résumé / LinkedIn** with the one-liner and outcome.
 - **Write a short recap post** ("What I built and learned at [event]"). It signals initiative and helps others.
 
+Before sharing a newer demo, keep the version the judges saw and label anything you added later. For example, “At the event we showed the map with sample data. On Tuesday we added live bus times.” Check the event rules before changing a submission.
+
 ## 3. Capture the lessons (a retro)
 
 Do a quick personal or team **retrospective** while it's fresh:
@@ -94,6 +96,7 @@ Ask serial hackathon winners about their record and you'll almost always hear th
 - [MLH](https://mlh.io) — its community and event calendar make "the next one" easy to find and keep the streak alive.
 - [Devpost — Project Gallery](https://devpost.com/software) — study winning projects after events to learn what edged them ahead.
 - [GitHub Docs — Managing your profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme) — showcase your projects.
+- [Creditable — Publishing a project after the deadline](https://creditable.vc/guide/hackathon-project-after-deadline) — see how to separate your portfolio update from an event entry on Devpost or Devfolio.
 - `[placeholder]` — Add your LinkedIn/portfolio link and a place you'll publish hackathon recap posts.
 
 ---
